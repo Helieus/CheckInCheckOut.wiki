@@ -26,7 +26,7 @@ We welcome contributions! 🎉
 
 ## Code of Conduct
 
-This project follows the [Contributor Covenant](https://www.contributor-covenant.org/) Code of Conduct. Please review it in [CODE OF CONDUCT](CODE OF CONDUCT) before contributing.
+This project follows the [Contributor Covenant](https://www.contributor-covenant.org/) Code of Conduct. Please review it in - [Code of Conduct](Code_of_Conduct)  before contributing.
 
 ## Want to Help in Other Ways?
 
