@@ -11,6 +11,8 @@ This wiki provides long-form documentation to help you install, use, and contrib
 - [Contributing](Contributing)  
 - [FAQ](FAQ)  
 - [Roadmap](Roadmap)  
+- [Governance](Governance)  
+
 
 Feel free to click **Edit** on any page to suggest improvements—wikis support real-time collaborative editing.
 
